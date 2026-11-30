@@ -1,6 +1,6 @@
 {% set provider = "kubectl" %}
 {% set goname = "github.com/alekc/terraform-provider-"+provider.lower() %}
-{% set version = "3.0.2" %}
+{% set version = "3.0.3" %}
 
 {% set name = goname.split('/')[-1] %}
 
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://{{ goname }}/archive/v{{ version }}.tar.gz
-  sha256: a8933bb7d16c761c7232385342ca1fb8efdc135ee2a865568cfa206e32a384da
+  sha256: e7f3fdae9886977603f771762f3bdf7111512c2bdb8920219c1fe6b635ecc265
 
 
 build:
